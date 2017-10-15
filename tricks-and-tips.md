@@ -1,2 +1,2 @@
-[[Run docker containers]]
-[[Docker stats show the container name]]
+* [[Run docker containers]]
+* [[Docker stats show the container name]]
